@@ -18,9 +18,9 @@ st.write("Ask questions about the library knowledge base.")
 
 
 # Load API key from file
-with open("demokey.txt", "r", encoding="utf-8") as f:
-    os.environ["OPENAI_API_KEY"] = f.read().strip()
-
+# with open("demokey.txt", "r", encoding="utf-8") as f:
+#    os.environ["OPENAI_API_KEY"] = f.read().strip()
+os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
 
 @st.cache_resource
 def build_qa_chain():
