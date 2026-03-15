@@ -1,9 +1,27 @@
-# library_knowledge.txt
+Panjab University Library Information
 
-# The library is open from 9 AM to 8 PM Monday to Saturday.
+Library Timings:
+Monday–Friday: 9:00 AM – 8:00 PM
+Saturday: 10:00 AM – 5:00 PM
+Sunday: Closed
 
-# Students can borrow up to 5 books.
+Library Services:
+• Book lending
+• Interlibrary loan
+• Digital repository access
+• Research consultation
 
-# Books can be renewed online through the library portal.
+Digital Databases Available:
+• IEEE Xplore
+• Scopus
+• Web of Science
+• JSTOR
+• ScienceDirect
 
-# Late return fine is 5 rupees per day.
+Borrowing Rules:
+Students may borrow 4 books for 14 days.
+Faculty members may borrow 10 books for 30 days.
+
+Contact:
+Email: library@university.edu
+Phone: +91-1234567890

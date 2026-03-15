@@ -13,7 +13,7 @@ from langchain_core.prompts import ChatPromptTemplate
 
 st.set_page_config(page_title="Library Assistant Chatbot", page_icon="📚")
 
-st.title("📚 Library Assistant Chatbot")
+st.title("📚 Panjab University Library Assistant Chatbot")
 st.write("Ask questions about the library knowledge base.")
 
 
